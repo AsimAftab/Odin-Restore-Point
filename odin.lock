@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-09T20:23:29.379538800Z",
+  "snapshot_id": "0e08b008-6642-47bf-b96c-afb97fd06254",
+  "files": [
+    {
+      "path": "machine.json",
+      "sha256": "88ee4614b06baefbdd980ee4b2867623a504c3c59ed17781ecc86120c183399c"
+    },
+    {
+      "path": "env.json",
+      "sha256": "c209732dcd2cea8023607da0ea0dced7bfd172f798581273fa9bb6ada4a8d599"
+    },
+    {
+      "path": "packages.json",
+      "sha256": "3182733f34f93b894180823b6cc1da0624ba8df85d2aa1898cbdf0ed618fe929"
+    },
+    {
+      "path": "vscode_extensions.json",
+      "sha256": "aef0f7f523379ec5115ff49aef329254a40b24070a2bab383e19fe557a710187"
+    },
+    {
+      "path": "git_config.json",
+      "sha256": "fbaccd4647fe89383d488fdebc869d6ea3423391d9c1f4e0225b668ac8d5701c"
+    }
+  ]
+}

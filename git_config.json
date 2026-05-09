@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "key": "user.name",
+      "value": "Asim Aftab",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "user.email",
+      "value": "asim.dev.cs@gmail.com",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "color.ui",
+      "value": "true",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "filter.lfs.required",
+      "value": "true",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "filter.lfs.clean",
+      "value": "git-lfs clean -- %f",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "filter.lfs.smudge",
+      "value": "git-lfs smudge -- %f",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "filter.lfs.process",
+      "value": "git-lfs filter-process",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    },
+    {
+      "key": "alias.tree",
+      "value": "log --oneline --graph --decorate --all",
+      "origin": "file:C:/Users/asima/.gitconfig"
+    }
+  ]
+}

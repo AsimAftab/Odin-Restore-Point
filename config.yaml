@@ -1,0 +1,17 @@
+storage_dir: null
+restore:
+  package_managers:
+  - winget
+  - choco
+  - scoop
+  restore_user_environment: true
+  restore_path: true
+  restore_vscode_extensions: true
+  restore_git_config: true
+sync:
+  branch: main
+  remote: https://github.com/AsimAftab/Odin-Restore-Point
+github:
+  repository_url: https://github.com/AsimAftab/Odin-Restore-Point
+  branch: main
+  token_key: github:https://github.com/asimaftab/odin-restore-point

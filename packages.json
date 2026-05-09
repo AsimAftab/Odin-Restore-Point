@@ -1,0 +1,879 @@
+{
+  "packages": [
+    {
+      "id": "7zip",
+      "name": "7zip",
+      "version": "25.01",
+      "source": "scoop",
+      "install_command": "scoop install 7zip"
+    },
+    {
+      "id": "Anaconda.Anaconda3",
+      "name": "Anaconda.Anaconda3",
+      "version": "2024.10-1",
+      "source": "winget",
+      "install_command": "winget install --id Anaconda.Anaconda3 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "AutoHotkey.AutoHotkey",
+      "name": "AutoHotkey.AutoHotkey",
+      "version": "2.0.19",
+      "source": "winget",
+      "install_command": "winget install --id AutoHotkey.AutoHotkey --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "BrowserStackInc.Requestly",
+      "name": "BrowserStackInc.Requestly",
+      "version": "25.12.23",
+      "source": "winget",
+      "install_command": "winget install --id BrowserStackInc.Requestly --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Bruno.Bruno",
+      "name": "Bruno.Bruno",
+      "version": "3.3.0",
+      "source": "winget",
+      "install_command": "winget install --id Bruno.Bruno --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Canonical.Ubuntu",
+      "name": "Canonical.Ubuntu",
+      "version": "2404.1.68.0",
+      "source": "winget",
+      "install_command": "winget install --id Canonical.Ubuntu --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Cascadia-Code",
+      "name": "Cascadia-Code",
+      "version": "2407.24",
+      "source": "scoop",
+      "install_command": "scoop install Cascadia-Code"
+    },
+    {
+      "id": "Cloudflare.Warp",
+      "name": "Cloudflare.Warp",
+      "version": "26.1.150.0",
+      "source": "winget",
+      "install_command": "winget install --id Cloudflare.Warp --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "DBBrowserForSQLite.DBBrowserForSQLite",
+      "name": "DBBrowserForSQLite.DBBrowserForSQLite",
+      "version": "3.13.99",
+      "source": "winget",
+      "install_command": "winget install --id DBBrowserForSQLite.DBBrowserForSQLite --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Datronicsoft.SpacedeskDriver.Server",
+      "name": "Datronicsoft.SpacedeskDriver.Server",
+      "version": "2.1.29.0",
+      "source": "winget",
+      "install_command": "winget install --id Datronicsoft.SpacedeskDriver.Server --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Docker.DockerDesktop",
+      "name": "Docker.DockerDesktop",
+      "version": "4.67.0",
+      "source": "winget",
+      "install_command": "winget install --id Docker.DockerDesktop --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "EpicGames.EpicGamesLauncher",
+      "name": "EpicGames.EpicGamesLauncher",
+      "version": "1.3.128.0",
+      "source": "winget",
+      "install_command": "winget install --id EpicGames.EpicGamesLauncher --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "GitHub.Copilot",
+      "name": "GitHub.Copilot",
+      "version": "v0.0.405",
+      "source": "winget",
+      "install_command": "winget install --id GitHub.Copilot --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "GitHub.GitHubDesktop",
+      "name": "GitHub.GitHubDesktop",
+      "version": "3.5.2",
+      "source": "winget",
+      "install_command": "winget install --id GitHub.GitHubDesktop --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "GitHub.cli",
+      "name": "GitHub.cli",
+      "version": "2.87.3",
+      "source": "winget",
+      "install_command": "winget install --id GitHub.cli --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Google.Antigravity",
+      "name": "Google.Antigravity",
+      "version": "1.23.2",
+      "source": "winget",
+      "install_command": "winget install --id Google.Antigravity --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Google.Chrome.EXE",
+      "name": "Google.Chrome.EXE",
+      "version": "147.0.7727.139",
+      "source": "winget",
+      "install_command": "winget install --id Google.Chrome.EXE --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Insecure.Nmap",
+      "name": "Insecure.Nmap",
+      "version": "7.98",
+      "source": "winget",
+      "install_command": "winget install --id Insecure.Nmap --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "JanDeDobbeleer.OhMyPosh",
+      "name": "JanDeDobbeleer.OhMyPosh",
+      "version": "26.17.0",
+      "source": "winget",
+      "install_command": "winget install --id JanDeDobbeleer.OhMyPosh --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "JetBrains.CLion",
+      "name": "JetBrains.CLion",
+      "version": "2024.1.4",
+      "source": "winget",
+      "install_command": "winget install --id JetBrains.CLion --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "JetBrains.IntelliJIDEA.Ultimate",
+      "name": "JetBrains.IntelliJIDEA.Ultimate",
+      "version": "2024.1.4",
+      "source": "winget",
+      "install_command": "winget install --id JetBrains.IntelliJIDEA.Ultimate --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "KB2919355",
+      "name": "KB2919355",
+      "version": "1.0.20160915",
+      "source": "chocolatey",
+      "install_command": "choco install KB2919355 -y"
+    },
+    {
+      "id": "KB2919442",
+      "name": "KB2919442",
+      "version": "1.0.20160915",
+      "source": "chocolatey",
+      "install_command": "choco install KB2919442 -y"
+    },
+    {
+      "id": "KB2999226",
+      "name": "KB2999226",
+      "version": "1.0.20181019",
+      "source": "chocolatey",
+      "install_command": "choco install KB2999226 -y"
+    },
+    {
+      "id": "KB3033929",
+      "name": "KB3033929",
+      "version": "1.0.5",
+      "source": "chocolatey",
+      "install_command": "choco install KB3033929 -y"
+    },
+    {
+      "id": "KB3035131",
+      "name": "KB3035131",
+      "version": "1.0.3",
+      "source": "chocolatey",
+      "install_command": "choco install KB3035131 -y"
+    },
+    {
+      "id": "Kitware.CMake",
+      "name": "Kitware.CMake",
+      "version": "4.0.2",
+      "source": "winget",
+      "install_command": "winget install --id Kitware.CMake --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MiKTeX.MiKTeX",
+      "name": "MiKTeX.MiKTeX",
+      "version": "24.1",
+      "source": "winget",
+      "install_command": "winget install --id MiKTeX.MiKTeX --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.AppInstaller",
+      "name": "Microsoft.AppInstaller",
+      "version": "1.28.240.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.AppInstaller --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.AzureCLI",
+      "name": "Microsoft.AzureCLI",
+      "version": "2.73.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.AzureCLI --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.CLRTypesSQLServer.2019",
+      "name": "Microsoft.CLRTypesSQLServer.2019",
+      "version": "15.0.2000.5",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.CLRTypesSQLServer.2019 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.DirectX",
+      "name": "Microsoft.DirectX",
+      "version": "9.29.1974.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.DirectX --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.DotNet.Native.Runtime",
+      "name": "Microsoft.DotNet.Native.Runtime",
+      "version": "2.2.28604.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.DotNet.Native.Runtime --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.DotNet.Runtime.6",
+      "name": "Microsoft.DotNet.Runtime.6",
+      "version": "6.0.36",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.DotNet.Runtime.6 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.DotNet.Runtime.8",
+      "name": "Microsoft.DotNet.Runtime.8",
+      "version": "8.0.26",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.DotNet.Runtime.8 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.Edge",
+      "name": "Microsoft.Edge",
+      "version": "148.0.3967.54",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.Edge --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.GameInput",
+      "name": "Microsoft.GameInput",
+      "version": "3.3.182.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.GameInput --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.OneDrive",
+      "name": "Microsoft.OneDrive",
+      "version": "26.063.0405.0002",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.OneDrive --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.PowerShell",
+      "name": "Microsoft.PowerShell",
+      "version": "7.6.0.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.PowerShell --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.PowerToys",
+      "name": "Microsoft.PowerToys",
+      "version": "0.97.2",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.PowerToys --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.Teams",
+      "name": "Microsoft.Teams",
+      "version": "25255.703.3978.7153",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.Teams --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.UI.Xaml.2.7",
+      "name": "Microsoft.UI.Xaml.2.7",
+      "version": "7.2409.9001.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.UI.Xaml.2.7 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.UI.Xaml.2.8",
+      "name": "Microsoft.UI.Xaml.2.8",
+      "version": "8.2511.26001.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.UI.Xaml.2.8 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCLibs.14",
+      "name": "Microsoft.VCLibs.14",
+      "version": "14.0.33519.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCLibs.14 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCLibs.Desktop.14",
+      "name": "Microsoft.VCLibs.Desktop.14",
+      "version": "14.0.33728.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCLibs.Desktop.14 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2008.x64",
+      "name": "Microsoft.VCRedist.2008.x64",
+      "version": "9.0.30729.6161",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2008.x64 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2008.x86",
+      "name": "Microsoft.VCRedist.2008.x86",
+      "version": "9.0.30729.6161",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2008.x86 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2013.x64",
+      "name": "Microsoft.VCRedist.2013.x64",
+      "version": "12.0.40664.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2013.x64 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2013.x86",
+      "name": "Microsoft.VCRedist.2013.x86",
+      "version": "12.0.40664.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2013.x86 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2015+.x64",
+      "name": "Microsoft.VCRedist.2015+.x64",
+      "version": "14.44.35211.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2015+.x64 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VCRedist.2015+.x86",
+      "name": "Microsoft.VCRedist.2015+.x86",
+      "version": "14.44.35211.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VCRedist.2015+.x86 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VisualStudio.2019.BuildTools",
+      "name": "Microsoft.VisualStudio.2019.BuildTools",
+      "version": "16.11.46",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VisualStudio.2019.BuildTools --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VisualStudio.2022.Community",
+      "name": "Microsoft.VisualStudio.2022.Community",
+      "version": "< 17.14.6",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VisualStudio.2022.Community --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.VisualStudioCode",
+      "name": "Microsoft.VisualStudioCode",
+      "version": "1.119.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.VisualStudioCode --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WSL",
+      "name": "Microsoft.WSL",
+      "version": "2.2.4.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WSL --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WebDeploy",
+      "name": "Microsoft.WebDeploy",
+      "version": "10.0.8215",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WebDeploy --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.1",
+      "name": "Microsoft.WindowsAppRuntime.1.1",
+      "version": "1.1.5",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.1 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.2",
+      "name": "Microsoft.WindowsAppRuntime.1.2",
+      "version": "> 1.2.2",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.2 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.3",
+      "name": "Microsoft.WindowsAppRuntime.1.3",
+      "version": "1.3.3",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.3 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.4",
+      "name": "Microsoft.WindowsAppRuntime.1.4",
+      "version": "> 1.4.5",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.4 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.5",
+      "name": "Microsoft.WindowsAppRuntime.1.5",
+      "version": "> 1.5.8",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.5 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.6",
+      "name": "Microsoft.WindowsAppRuntime.1.6",
+      "version": "1.6.9",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.6 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.7",
+      "name": "Microsoft.WindowsAppRuntime.1.7",
+      "version": "1.7.9",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.7 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsAppRuntime.1.8",
+      "name": "Microsoft.WindowsAppRuntime.1.8",
+      "version": "8000.836.2153.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsAppRuntime.1.8 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsSDK.10.0.19041",
+      "name": "Microsoft.WindowsSDK.10.0.19041",
+      "version": "10.0.19041.685",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsSDK.10.0.19041 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.WindowsTerminal",
+      "name": "Microsoft.WindowsTerminal",
+      "version": "1.24.10921.0",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.WindowsTerminal --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Microsoft.msmpi",
+      "name": "Microsoft.msmpi",
+      "version": "10.1.12498.16",
+      "source": "winget",
+      "install_command": "winget install --id Microsoft.msmpi --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MongoDB.Compass.Full",
+      "name": "MongoDB.Compass.Full",
+      "version": "1.47.1",
+      "source": "winget",
+      "install_command": "winget install --id MongoDB.Compass.Full --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MongoDB.DatabaseTools",
+      "name": "MongoDB.DatabaseTools",
+      "version": "100.14.0",
+      "source": "winget",
+      "install_command": "winget install --id MongoDB.DatabaseTools --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MongoDB.MongoDBAtlasCLI",
+      "name": "MongoDB.MongoDBAtlasCLI",
+      "version": "1.30.0",
+      "source": "winget",
+      "install_command": "winget install --id MongoDB.MongoDBAtlasCLI --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MongoDB.Server",
+      "name": "MongoDB.Server",
+      "version": "8.0.3",
+      "source": "winget",
+      "install_command": "winget install --id MongoDB.Server --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "MongoDB.Shell",
+      "name": "MongoDB.Shell",
+      "version": "2.3.3",
+      "source": "winget",
+      "install_command": "winget install --id MongoDB.Shell --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Mozilla.Firefox",
+      "name": "Mozilla.Firefox",
+      "version": "138.0.4",
+      "source": "winget",
+      "install_command": "winget install --id Mozilla.Firefox --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Netsoft.Hubstaff",
+      "name": "Netsoft.Hubstaff",
+      "version": "1.7.3",
+      "source": "winget",
+      "install_command": "winget install --id Netsoft.Hubstaff --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Notion.Notion",
+      "name": "Notion.Notion",
+      "version": "7.9.0",
+      "source": "winget",
+      "install_command": "winget install --id Notion.Notion --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Nvidia.CUDA",
+      "name": "Nvidia.CUDA",
+      "version": "12.8",
+      "source": "winget",
+      "install_command": "winget install --id Nvidia.CUDA --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Nvidia.PhysX",
+      "name": "Nvidia.PhysX",
+      "version": "9.23.1019",
+      "source": "winget",
+      "install_command": "winget install --id Nvidia.PhysX --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Ollama.Ollama",
+      "name": "Ollama.Ollama",
+      "version": "0.17.5",
+      "source": "winget",
+      "install_command": "winget install --id Ollama.Ollama --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "OpenJS.NodeJS.22",
+      "name": "OpenJS.NodeJS.22",
+      "version": "22.13.1",
+      "source": "winget",
+      "install_command": "winget install --id OpenJS.NodeJS.22 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Oracle.JDK.17",
+      "name": "Oracle.JDK.17",
+      "version": "17.0.12.0",
+      "source": "winget",
+      "install_command": "winget install --id Oracle.JDK.17 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Oracle.MySQL",
+      "name": "Oracle.MySQL",
+      "version": "8.4.3",
+      "source": "winget",
+      "install_command": "winget install --id Oracle.MySQL --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Oracle.MySQLWorkbench",
+      "name": "Oracle.MySQLWorkbench",
+      "version": "8.0.43",
+      "source": "winget",
+      "install_command": "winget install --id Oracle.MySQLWorkbench --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Oracle.VirtualBox",
+      "name": "Oracle.VirtualBox",
+      "version": "7.0.20",
+      "source": "winget",
+      "install_command": "winget install --id Oracle.VirtualBox --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Parsec.Parsec",
+      "name": "Parsec.Parsec",
+      "version": "> 150.101.0.0",
+      "source": "winget",
+      "install_command": "winget install --id Parsec.Parsec --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Parsec.ParsecVDD",
+      "name": "Parsec.ParsecVDD",
+      "version": "0.45.0.0",
+      "source": "winget",
+      "install_command": "winget install --id Parsec.ParsecVDD --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Perplexity.Comet",
+      "name": "Perplexity.Comet",
+      "version": "139.1.7258.19069",
+      "source": "winget",
+      "install_command": "winget install --id Perplexity.Comet --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "PortSwigger.BurpSuite.Community",
+      "name": "PortSwigger.BurpSuite.Community",
+      "version": "2025.7.4",
+      "source": "winget",
+      "install_command": "winget install --id PortSwigger.BurpSuite.Community --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "PostgreSQL.PostgreSQL.17",
+      "name": "PostgreSQL.PostgreSQL.17",
+      "version": "17.9-3",
+      "source": "winget",
+      "install_command": "winget install --id PostgreSQL.PostgreSQL.17 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Python.Launcher",
+      "name": "Python.Launcher",
+      "version": "3.13.5",
+      "source": "winget",
+      "install_command": "winget install --id Python.Launcher --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Python.Python.3.12",
+      "name": "Python.Python.3.12",
+      "version": "3.12.4",
+      "source": "winget",
+      "install_command": "winget install --id Python.Python.3.12 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Python.Python.3.13",
+      "name": "Python.Python.3.13",
+      "version": "3.13.5",
+      "source": "winget",
+      "install_command": "winget install --id Python.Python.3.13 --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "RARLab.WinRAR",
+      "name": "RARLab.WinRAR",
+      "version": "7.01.0",
+      "source": "winget",
+      "install_command": "winget install --id RARLab.WinRAR --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Rustlang.Rustup",
+      "name": "Rustlang.Rustup",
+      "version": "1.29.0",
+      "source": "winget",
+      "install_command": "winget install --id Rustlang.Rustup --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "SlackTechnologies.Slack",
+      "name": "SlackTechnologies.Slack",
+      "version": "4.47.65",
+      "source": "winget",
+      "install_command": "winget install --id SlackTechnologies.Slack --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Termius.Termius",
+      "name": "Termius.Termius",
+      "version": "9.38.1",
+      "source": "winget",
+      "install_command": "winget install --id Termius.Termius --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Valve.Steam",
+      "name": "Valve.Steam",
+      "version": "2.10.91.91",
+      "source": "winget",
+      "install_command": "winget install --id Valve.Steam --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Wacom.WacomTabletDriver",
+      "name": "Wacom.WacomTabletDriver",
+      "version": "6.4.6-2",
+      "source": "winget",
+      "install_command": "winget install --id Wacom.WacomTabletDriver --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Warp.Warp",
+      "name": "Warp.Warp",
+      "version": "v0.2025.07.09.08.11.stable_01",
+      "source": "winget",
+      "install_command": "winget install --id Warp.Warp --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "WiresharkFoundation.Wireshark",
+      "name": "WiresharkFoundation.Wireshark",
+      "version": "4.6.1",
+      "source": "winget",
+      "install_command": "winget install --id WiresharkFoundation.Wireshark --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "Wondershare.Filmora",
+      "name": "Wondershare.Filmora",
+      "version": "Unknown",
+      "source": "winget",
+      "install_command": "winget install --id Wondershare.Filmora --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "XP99K37G9CWBDC",
+      "name": "XP99K37G9CWBDC",
+      "version": "9.7.2",
+      "source": "winget",
+      "install_command": "winget install --id XP99K37G9CWBDC --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "chocolatey",
+      "name": "chocolatey",
+      "version": "2.6.0",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey -y"
+    },
+    {
+      "id": "chocolatey-compatibility.extension",
+      "name": "chocolatey-compatibility.extension",
+      "version": "1.0.0",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey-compatibility.extension -y"
+    },
+    {
+      "id": "chocolatey-core.extension",
+      "name": "chocolatey-core.extension",
+      "version": "1.4.0",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey-core.extension -y"
+    },
+    {
+      "id": "chocolatey-dotnetfx.extension",
+      "name": "chocolatey-dotnetfx.extension",
+      "version": "1.0.1",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey-dotnetfx.extension -y"
+    },
+    {
+      "id": "chocolatey-visualstudio.extension",
+      "name": "chocolatey-visualstudio.extension",
+      "version": "1.11.1",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey-visualstudio.extension -y"
+    },
+    {
+      "id": "chocolatey-windowsupdate.extension",
+      "name": "chocolatey-windowsupdate.extension",
+      "version": "1.0.5",
+      "source": "chocolatey",
+      "install_command": "choco install chocolatey-windowsupdate.extension -y"
+    },
+    {
+      "id": "dotnetfx",
+      "name": "dotnetfx",
+      "version": "4.8.0.20220524",
+      "source": "chocolatey",
+      "install_command": "choco install dotnetfx -y"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "ffmpeg",
+      "version": "7.1.1",
+      "source": "chocolatey",
+      "install_command": "choco install ffmpeg -y"
+    },
+    {
+      "id": "flux.flux",
+      "name": "flux.flux",
+      "version": "4.134",
+      "source": "winget",
+      "install_command": "winget install --id flux.flux --exact --accept-package-agreements --accept-source-agreements"
+    },
+    {
+      "id": "localxpose",
+      "name": "localxpose",
+      "version": "24.9.2",
+      "source": "chocolatey",
+      "install_command": "choco install localxpose -y"
+    },
+    {
+      "id": "maven",
+      "name": "maven",
+      "version": "3.9.10",
+      "source": "chocolatey",
+      "install_command": "choco install maven -y"
+    },
+    {
+      "id": "ngrok",
+      "name": "ngrok",
+      "version": "3.19.0",
+      "source": "chocolatey",
+      "install_command": "choco install ngrok -y"
+    },
+    {
+      "id": "oh-my-posh",
+      "name": "oh-my-posh",
+      "version": "26.17.0",
+      "source": "chocolatey",
+      "install_command": "choco install oh-my-posh -y"
+    },
+    {
+      "id": "python",
+      "name": "python",
+      "version": "3.13.1",
+      "source": "chocolatey",
+      "install_command": "choco install python -y"
+    },
+    {
+      "id": "python3",
+      "name": "python3",
+      "version": "3.13.1",
+      "source": "chocolatey",
+      "install_command": "choco install python3 -y"
+    },
+    {
+      "id": "python312",
+      "name": "python312",
+      "version": "3.12.4",
+      "source": "chocolatey",
+      "install_command": "choco install python312 -y"
+    },
+    {
+      "id": "python313",
+      "name": "python313",
+      "version": "3.13.1",
+      "source": "chocolatey",
+      "install_command": "choco install python313 -y"
+    },
+    {
+      "id": "supabase",
+      "name": "supabase",
+      "version": "2.75.0",
+      "source": "scoop",
+      "install_command": "scoop install supabase"
+    },
+    {
+      "id": "terraform",
+      "name": "terraform",
+      "version": "1.12.1",
+      "source": "chocolatey",
+      "install_command": "choco install terraform -y"
+    },
+    {
+      "id": "vcredist140",
+      "name": "vcredist140",
+      "version": "14.40.33810",
+      "source": "chocolatey",
+      "install_command": "choco install vcredist140 -y"
+    },
+    {
+      "id": "vcredist2015",
+      "name": "vcredist2015",
+      "version": "14.0.24215.20170201",
+      "source": "chocolatey",
+      "install_command": "choco install vcredist2015 -y"
+    },
+    {
+      "id": "visualstudio-installer",
+      "name": "visualstudio-installer",
+      "version": "2.0.3",
+      "source": "chocolatey",
+      "install_command": "choco install visualstudio-installer -y"
+    },
+    {
+      "id": "visualstudio2019-workload-vctools",
+      "name": "visualstudio2019-workload-vctools",
+      "version": "1.0.1",
+      "source": "chocolatey",
+      "install_command": "choco install visualstudio2019-workload-vctools -y"
+    },
+    {
+      "id": "visualstudio2019buildtools",
+      "name": "visualstudio2019buildtools",
+      "version": "16.11.38",
+      "source": "chocolatey",
+      "install_command": "choco install visualstudio2019buildtools -y"
+    }
+  ]
+}

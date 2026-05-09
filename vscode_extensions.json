@@ -1,0 +1,308 @@
+{
+  "extensions": [
+    {
+      "identifier": "alexisvt.flutter-snippets",
+      "version": "3.0.0"
+    },
+    {
+      "identifier": "anthropic.claude-code",
+      "version": "2.1.138"
+    },
+    {
+      "identifier": "austenc.tailwind-docs",
+      "version": "2.1.0"
+    },
+    {
+      "identifier": "bourhaouta.tailwindshades",
+      "version": "0.0.5"
+    },
+    {
+      "identifier": "bradlc.vscode-tailwindcss",
+      "version": "0.14.29"
+    },
+    {
+      "identifier": "christian-kohler.npm-intellisense",
+      "version": "1.4.5"
+    },
+    {
+      "identifier": "circlecodesolution.ccs-flutter-color",
+      "version": "2.2.0"
+    },
+    {
+      "identifier": "coderabbit.coderabbit-vscode",
+      "version": "0.19.2"
+    },
+    {
+      "identifier": "dart-code.dart-code",
+      "version": "3.134.0"
+    },
+    {
+      "identifier": "dart-code.flutter",
+      "version": "3.134.0"
+    },
+    {
+      "identifier": "davidanson.vscode-markdownlint",
+      "version": "0.61.2"
+    },
+    {
+      "identifier": "dbaeumer.vscode-eslint",
+      "version": "3.0.24"
+    },
+    {
+      "identifier": "docker.docker",
+      "version": "0.18.0"
+    },
+    {
+      "identifier": "dsznajder.es7-react-js-snippets",
+      "version": "4.4.3"
+    },
+    {
+      "identifier": "eamodio.gitlens",
+      "version": "17.12.2"
+    },
+    {
+      "identifier": "ecmel.vscode-html-css",
+      "version": "2.0.14"
+    },
+    {
+      "identifier": "firefox-devtools.vscode-firefox-debug",
+      "version": "2.15.0"
+    },
+    {
+      "identifier": "franneck94.c-cpp-runner",
+      "version": "9.5.0"
+    },
+    {
+      "identifier": "github.copilot-chat",
+      "version": "0.45.1"
+    },
+    {
+      "identifier": "github.github-vscode-theme",
+      "version": "6.3.5"
+    },
+    {
+      "identifier": "github.remotehub",
+      "version": "0.64.0"
+    },
+    {
+      "identifier": "github.vscode-github-actions",
+      "version": "0.31.5"
+    },
+    {
+      "identifier": "github.vscode-pull-request-github",
+      "version": "0.142.0"
+    },
+    {
+      "identifier": "irony.qsseditor",
+      "version": "0.0.4"
+    },
+    {
+      "identifier": "marcelovelasquez.flutter-tree",
+      "version": "1.0.0"
+    },
+    {
+      "identifier": "mechatroner.rainbow-csv",
+      "version": "3.24.1"
+    },
+    {
+      "identifier": "mhutchie.git-graph",
+      "version": "1.30.0"
+    },
+    {
+      "identifier": "mongodb.mongodb-vscode",
+      "version": "1.16.0"
+    },
+    {
+      "identifier": "ms-azuretools.vscode-containers",
+      "version": "2.4.4"
+    },
+    {
+      "identifier": "ms-azuretools.vscode-docker",
+      "version": "2.0.0"
+    },
+    {
+      "identifier": "ms-dotnettools.csdevkit",
+      "version": "3.10.14"
+    },
+    {
+      "identifier": "ms-dotnettools.csharp",
+      "version": "2.130.5"
+    },
+    {
+      "identifier": "ms-dotnettools.vscode-dotnet-runtime",
+      "version": "3.0.0"
+    },
+    {
+      "identifier": "ms-kubernetes-tools.vscode-kubernetes-tools",
+      "version": "1.3.29"
+    },
+    {
+      "identifier": "ms-python.debugpy",
+      "version": "2026.6.0"
+    },
+    {
+      "identifier": "ms-python.python",
+      "version": "2026.4.0"
+    },
+    {
+      "identifier": "ms-python.vscode-pylance",
+      "version": "2026.2.1"
+    },
+    {
+      "identifier": "ms-python.vscode-python-envs",
+      "version": "1.30.0"
+    },
+    {
+      "identifier": "ms-toolsai.jupyter",
+      "version": "2025.9.1"
+    },
+    {
+      "identifier": "ms-toolsai.jupyter-keymap",
+      "version": "1.1.2"
+    },
+    {
+      "identifier": "ms-toolsai.jupyter-renderers",
+      "version": "1.3.0"
+    },
+    {
+      "identifier": "ms-toolsai.vscode-ai-remote",
+      "version": "1.4.7"
+    },
+    {
+      "identifier": "ms-toolsai.vscode-jupyter-cell-tags",
+      "version": "0.1.9"
+    },
+    {
+      "identifier": "ms-toolsai.vscode-jupyter-slideshow",
+      "version": "0.1.6"
+    },
+    {
+      "identifier": "ms-vscode-remote.remote-containers",
+      "version": "0.459.0"
+    },
+    {
+      "identifier": "ms-vscode-remote.remote-wsl",
+      "version": "0.104.3"
+    },
+    {
+      "identifier": "ms-vscode.azure-repos",
+      "version": "0.40.0"
+    },
+    {
+      "identifier": "ms-vscode.cpp-devtools",
+      "version": "0.5.13"
+    },
+    {
+      "identifier": "ms-vscode.cpptools",
+      "version": "1.32.2"
+    },
+    {
+      "identifier": "ms-vscode.cpptools-extension-pack",
+      "version": "1.5.1"
+    },
+    {
+      "identifier": "ms-vscode.cpptools-themes",
+      "version": "2.0.0"
+    },
+    {
+      "identifier": "ms-vscode.remote-explorer",
+      "version": "0.5.0"
+    },
+    {
+      "identifier": "ms-vscode.remote-repositories",
+      "version": "0.42.0"
+    },
+    {
+      "identifier": "ms-vscode.remote-server",
+      "version": "1.5.3"
+    },
+    {
+      "identifier": "nash.awesome-flutter-snippets",
+      "version": "4.0.1"
+    },
+    {
+      "identifier": "neo4j-extensions.neo4j-for-vscode",
+      "version": "1.16.0"
+    },
+    {
+      "identifier": "redhat.java",
+      "version": "1.54.0"
+    },
+    {
+      "identifier": "redhat.vscode-yaml",
+      "version": "1.23.0"
+    },
+    {
+      "identifier": "ritwickdey.liveserver",
+      "version": "5.7.10"
+    },
+    {
+      "identifier": "seanwu.vscode-qt-for-python",
+      "version": "7.6.0"
+    },
+    {
+      "identifier": "seepine.md-editor",
+      "version": "0.1.1"
+    },
+    {
+      "identifier": "shd101wyy.markdown-preview-enhanced",
+      "version": "0.8.25"
+    },
+    {
+      "identifier": "theqtcompany.qt-core",
+      "version": "1.12.0"
+    },
+    {
+      "identifier": "tomoki1207.pdf",
+      "version": "1.2.2"
+    },
+    {
+      "identifier": "uctakeoff.vscode-counter",
+      "version": "3.7.2"
+    },
+    {
+      "identifier": "unifiedjs.vscode-mdx",
+      "version": "1.8.17"
+    },
+    {
+      "identifier": "vadimcn.vscode-lldb",
+      "version": "1.12.1"
+    },
+    {
+      "identifier": "vscjava.vscode-gradle",
+      "version": "3.17.3"
+    },
+    {
+      "identifier": "vscjava.vscode-java-debug",
+      "version": "0.59.0"
+    },
+    {
+      "identifier": "vscjava.vscode-java-dependency",
+      "version": "0.27.2"
+    },
+    {
+      "identifier": "vscjava.vscode-java-pack",
+      "version": "0.30.5"
+    },
+    {
+      "identifier": "vscjava.vscode-java-test",
+      "version": "0.45.0"
+    },
+    {
+      "identifier": "vscjava.vscode-maven",
+      "version": "0.45.3"
+    },
+    {
+      "identifier": "wakatime.vscode-wakatime",
+      "version": "30.1.3"
+    },
+    {
+      "identifier": "yzhang.markdown-all-in-one",
+      "version": "3.6.3"
+    },
+    {
+      "identifier": "zarifprogrammer.tailwind-snippets",
+      "version": "1.0.2"
+    }
+  ]
+}
